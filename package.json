@@ -24,7 +24,7 @@
     "check:clock": "node scripts/test-at.mjs"
   },
   "dependencies": {
-    "@google-cloud/storage": "^8.4.0",
+    "@google-cloud/storage": "^9.1.0",
     "google-auth-library": "^11.3.4",
     "libphonenumber-js": "^1.13.17",
     "node-domexception": "file:vendor/node-domexception",
