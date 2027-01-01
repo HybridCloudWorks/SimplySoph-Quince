@@ -25,12 +25,12 @@
   },
   "dependencies": {
     "@google-cloud/storage": "^9.1.0",
-    "google-auth-library": "^11.3.4",
-    "libphonenumber-js": "^1.13.17",
+    "google-auth-library": "^11.4.1",
+    "libphonenumber-js": "^1.13.19",
     "node-domexception": "file:vendor/node-domexception",
     "qrcode": "^1.5.4",
     "sharp": "^0.35.6",
-    "twilio": "^6.3.1"
+    "twilio": "^6.4.1"
   },
   "overrides": {
     "gaxios": {
@@ -39,7 +39,7 @@
     "node-domexception": "$node-domexception"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.1",
     "axe-core": "4.14.1"
   }
 }
