@@ -1,0 +1,1 @@
+{"rule":[{"action":{"type":"Delete"},"condition":{"matchesPrefix":["private/uploads/"],"isLive":false,"daysSinceNoncurrentTime":1}}]}
